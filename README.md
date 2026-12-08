@@ -209,3 +209,22 @@ In mongoDB, two functions:
 .skip(20) & .limit(10) => users 21-30
 
 skip = (page-1) \* limit
+
+# sending Emails via SES
+
+- create a IAM user
+- Give Access to AmazonSESFullAccess
+- Amazon SES : Create an Identity
+- verfiy your domain name
+- verify an email address
+
+- install AWS SDK - v3
+
+- code example: https://github.com/awsdocs/aws-doc-sdk-examples/tree/main/javascriptv3/example_code/ses#code-examples
+
+- setup SesClient
+- access credentials should be created in Iam user security credentials tab
+- Add the credentials to the env file : the keys
+- write code for sesClient
+- write code for sending email
+- make the email dynamic by passing more params to the run function
