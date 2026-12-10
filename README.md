@@ -228,3 +228,30 @@ skip = (page-1) \* limit
 - write code for sesClient
 - write code for sending email
 - make the email dynamic by passing more params to the run function
+
+# Scheduling cron Jobs:
+
+- install node-cron
+- learning about cron expressions syntax: cronTab.guru
+- schedule a job
+- install date-fns
+- find all the unique email id who got connection request yesterday
+- send email
+- explore queue mechanism (like bee-queue) to send bulk emails when users are in bulk
+- Also you can chekc Amazon SES Bulk Emails
+- make send email dynamic
+
+# Integrating Payments via RazorPay:
+
+## API:
+
+1. Create Order : /createOrder
+2. Payment verification: /verfiyPayment
+
+Backend has secret key, that secret key will be used to connect to Razorpay
+
+- Razorpay Payment Gateway Integration
+  - Sign up on Razorpay & complete KYC
+  -
+
+# Real Time Chat using Websocekt (using library Socket.io)
